@@ -1,0 +1,11 @@
+{
+  "name": "workplace-presence-monitoring",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "python -m unittest discover backend/tests"
+  }
+}
+
